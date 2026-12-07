@@ -154,15 +154,15 @@
       /* Hide navbar by moving it above the viewport */
     }
   </style>
-</head>
+<style>header{box-sizing:border-box;background:#151515;border-bottom:3px solid #ffc107;padding:22px clamp(20px,5vw,80px);display:flex;align-items:center;justify-content:space-between;gap:24px;text-align:left}header .brand{display:flex;flex-direction:column;text-decoration:none;color:white}header .brand strong{font-size:30px;font-weight:900;font-style:italic;letter-spacing:-1px;line-height:1}header .brand strong span{color:#ffc107}header .brand small{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;margin-top:8px;color:#ddd}header nav ul{display:flex;align-items:center;flex-wrap:wrap;gap:22px}header nav ul li{margin:0}header nav a{font-size:14px;font-weight:600}header nav a[aria-current]{color:#ffc107}header nav a[href="recap.html"]{border:1px solid #ffc107;padding:9px 13px;border-radius:4px;color:#ffc107;display:inline-block}@media(max-width:760px){header{flex-direction:column;text-align:center;gap:18px;padding:20px 12px}header nav ul{justify-content:center;gap:12px}}</style></head>
 
 <body>
   <!-- Navigation bar -->
   <header>
-    <h1>Push-Pull Event</h1>
+    <a class="brand" href="index.html"><strong>WAD<span>FITNESS</span></strong><small>Push-Pull Meet · Ethiopia</small></a>
     <nav>
       <ul>
-        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html" aria-current="page">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="meet.html">Meet</a></li>
         <li><a href="recap.html">Event Recap</a></li>
